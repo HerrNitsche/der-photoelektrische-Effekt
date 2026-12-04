@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Photoeffekt-Labor – Hallwachs & Einstein</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#131b2f;--panel2:#0e1729;--line:#263451;--text:#edf3ff;--muted:#9aabc7;--cyan:#5be3db;--violet:#a88bff;--yellow:#ffd166;--red:#ff7f8e;--green:#73e0a1}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -20%,#26365d 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;color:inherit}.wrap{max-width:1180px;margin:auto;padding:28px 22px 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.brand-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:#1a2942;color:var(--cyan);font-size:23px}.eyebrow{color:var(--cyan);font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.brand h1{font-size:19px;margin:2px 0 0}.top-note{font-size:12px;color:var(--muted)}.hero{margin:12px 0 24px}.hero h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.04em;margin:0 0 10px}.hero p{margin:0;color:var(--muted);max-width:720px}.tabs{display:flex;gap:8px;padding:6px;border:1px solid var(--line);background:#0d1526;border-radius:14px;width:max-content;margin:22px 0}.tab{border:0;background:transparent;color:var(--muted);padding:10px 17px;border-radius:10px;font-weight:700}.tab[aria-selected="true"]{background:#263653;color:white;box-shadow:inset 0 0 0 1px #3b5278}.tab span{color:var(--cyan);margin-right:7px}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,.85fr);gap:18px}.card{background:linear-gradient(145deg,rgba(21,31,53,.97),rgba(14,22,39,.98));border:1px solid var(--line);border-radius:18px;overflow:hidden}.card-head{padding:18px 20px 14px;border-bottom:1px solid var(--line);display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.card-head h3{margin:0;font-size:16px}.sub{color:var(--muted);font-size:12px;margin-top:3px}.badge{font-size:11px;padding:5px 9px;border-radius:99px;background:#1c3143;color:var(--cyan);white-space:nowrap}.scene{position:relative;min-height:320px;margin:16px;background:linear-gradient(180deg,#0c1424,#111c30);border:1px solid #202f4b;border-radius:14px;overflow:hidden}.scene-label{position:absolute;top:13px;left:15px;color:#aab8cf;font-size:11px;letter-spacing:.06em;text-transform:uppercase}.beam{position:absolute;top:48%;left:10%;width:35%;height:4px;background:linear-gradient(90deg,transparent,var(--violet),#fff);filter:drop-shadow(0 0 7px var(--violet));transform:rotate(-17deg);transform-origin:left;opacity:.85}.beam:before,.beam:after{content:"";position:absolute;left:20%;top:-21px;height:46px;width:2px;background:#b49aff;box-shadow:35px 7px #b49aff,70px -4px #b49aff,105px 3px #b49aff;opacity:.35}.lamp{position:absolute;left:9%;top:28%;width:51px;height:51px;border-radius:50%;background:#a88bff;box-shadow:0 0 18px #a88bff,0 0 60px #7f63ff;z-index:2}.lamp.off{background:#49536b;box-shadow:none}.lamp:after{content:"";position:absolute;inset:12px;background:#eeeaff;border-radius:50%}.plate{position:absolute;left:49%;top:28%;width:15px;height:44%;border-radius:5px;background:linear-gradient(90deg,#6e7890,#e3eaf5,#78839d);box-shadow:0 0 14px #cbd9ef55}.plate:after{content:"Zn";position:absolute;top:46%;left:18px;color:#dce7fa;font-size:12px;font-weight:700}.electron{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:fly 1.6s linear infinite;opacity:0}.electron:nth-of-type(5){animation-delay:.3s}.electron:nth-of-type(6){animation-delay:.8s}.electron:nth-of-type(7){animation-delay:1.1s}@keyframes fly{0%{left:51%;top:45%;opacity:0;transform:scale(.6)}15%{opacity:1}90%{opacity:1}100%{left:82%;top:var(--y,55%);opacity:0;transform:scale(1.2)}}.scope{position:absolute;right:9%;top:23%;width:78px;height:115px;border:3px solid #8290a9;border-bottom:0;border-radius:42px 42px 0 0;opacity:.9}.scope:before{content:"";position:absolute;left:35px;bottom:-4px;width:3px;height:92px;background:#aebbd2;transform:rotate(var(--leaf-angle,0deg));transform-origin:bottom}.scope:after{content:"";position:absolute;left:19px;bottom:-5px;width:40px;height:4px;background:#8795ad}.charge{position:absolute;right:10%;top:12%;color:var(--yellow);font-weight:800;font-size:19px}.scene-caption{position:absolute;left:16px;bottom:13px;color:var(--muted);font-size:12px}.diagram-photo{display:none}.scene.photo .diagram-hall{display:none}.scene.photo .diagram-photo{display:block}.scene.photo .lamp{left:8%;top:42%;width:42px;height:42px}.scene.photo .beam{left:11%;top:51%;width:31%;transform:none}.cathode{position:absolute;left:44%;top:26%;height:48%;width:12px;background:linear-gradient(90deg,#626f8b,#e2e8f1,#66718a);border-radius:3px}.cathode:after{content:"Kathode";position:absolute;top:100%;left:-24px;white-space:nowrap;color:#cbd6e8;font-size:11px}.anode{position:absolute;right:19%;top:26%;height:48%;width:7px;background:#e2b765;border-radius:3px}.anode:after{content:"Anode";position:absolute;top:100%;left:-18px;white-space:nowrap;color:#cbd6e8;font-size:11px}.wire{position:absolute;right:5%;top:39%;width:14%;height:28%;border:2px solid #7888a5;border-left:0;border-bottom:0;border-radius:0 25px 0 0}.meter{position:absolute;right:6%;top:48%;border:1px solid #556783;border-radius:8px;background:#10192a;padding:6px 9px;font:700 12px ui-monospace,monospace;color:var(--green)}.scene.photo .electron{animation-name:flyphoto}.scene.photo .electron{left:46%}@keyframes flyphoto{0%{left:46%;top:45%;opacity:0}15%{opacity:1}85%{opacity:1}100%{left:77%;top:var(--y,55%);opacity:0}}.scene.photo .beam{display:block}.scene.photo .scope{display:none}.scene.photo .charge{display:none}.controls{padding:0 20px 19px}.control{margin:15px 0}.control-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:7px;font-size:13px}.control-top label{font-weight:650}.value{color:var(--cyan);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:var(--cyan)}select{width:100%;background:#0c1527;color:var(--text);border:1px solid #33425e;border-radius:9px;padding:10px 11px}.range-labels{display:flex;justify-content:space-between;color:#8091ad;font-size:10px;margin-top:-3px}.select-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.side{display:flex;flex-direction:column;gap:16px}.readouts{padding:16px 18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{border:1px solid #263653;background:#101a2d;padding:12px;border-radius:12px}.metric .label{font-size:11px;color:var(--muted)}.metric strong{display:block;font-size:20px;margin-top:4px;font-variant-numeric:tabular-nums}.metric small{display:block;color:#8394af;font-size:10px;margin-top:2px}.status{margin:0 16px 16px;padding:12px;border-radius:11px;background:#142b2b;border:1px solid #23504e;color:#b5eee5;font-size:12px}.status.warn{background:#302717;border-color:#554520;color:#f5dc9b}.status.off{background:#2c1e2b;border-color:#543048;color:#f3b9c8}.theory{padding:17px 19px}.theory h3{font-size:14px;margin:0 0 9px}.theory p{margin:0;color:#b3c0d5;font-size:12px}.equation{margin:12px 0;padding:10px;border-radius:9px;background:#0d1628;text-align:center;color:#e5eaff;font-family:Georgia,serif;font-size:16px}.hint{border-left:2px solid var(--violet);padding-left:10px;margin-top:12px!important}.foot{color:#71819d;font-size:11px;margin:18px 2px 0}.hidden{display:none!important}.reset{margin-top:11px;border:1px solid #354560;border-radius:8px;padding:8px 11px;background:#111b2d;color:#c6d3e6;font-size:12px}.reset:hover,.tab:hover{filter:brightness(1.2)}@media(max-width:850px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.top-note{display:none}}@media(max-width:560px){.wrap{padding:20px 13px 35px}.top{margin-bottom:20px}.tabs{width:100%}.tab{flex:1;padding:9px 5px;font-size:12px}.side{display:flex}.scene{min-height:280px;margin:10px}.select-row{grid-template-columns:1fr}.card-head{padding:15px}.controls{padding:0 15px 15px}.hero p{font-size:13px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand"><div class="brand-icon">ϕ</div><div><div class="eyebrow">Interaktives Physik-Labor</div><h1>Licht trifft Materie</h1></div></div>
+      <div class="top-note">Modellversuch · Klasse 10–12</div>
+    </header>
+    <section class="hero"><h2>Der Photoeffekt</h2><p>Untersuche, wie Licht Elektronen aus einer Metalloberfläche lösen kann – und vergleiche den Hallwachs-Versuch mit der Messung der Fotozellen-Spannung.</p></section>
+    <nav class="tabs" role="tablist" aria-label="Simulation wählen">
+      <button class="tab" id="tab-hall" role="tab" aria-selected="true" aria-controls="sim"><span>01</span>Hallwachs-Effekt</button>
+      <button class="tab" id="tab-photo" role="tab" aria-selected="false" aria-controls="sim"><span>02</span>Photoeffekt</button>
+    </nav>
+    <section class="layout" id="sim">
+      <article class="card">
+        <div class="card-head"><div><h3 id="scene-title">Hallwachs-Versuch</h3><div class="sub" id="scene-sub">Entladung eines geladenen Elektroskops durch UV-Licht</div></div><div class="badge" id="mode-badge">Elektroskop</div></div>
+        <div class="scene" id="scene" aria-label="Animation des Versuchsaufbaus">
+          <div class="scene-label" id="scene-label">Versuchsaufbau · Seitenansicht</div>
+          <div class="lamp" id="lamp"></div><div class="beam" id="beam"></div>
+          <div class="diagram-hall"><div class="plate"></div><div class="scope" id="scope"></div><div class="charge" id="charge-mark">− − −</div></div>
+          <div class="diagram-photo"><div class="cathode"></div><div class="anode"></div><div class="wire"></div><div class="meter" id="meter">I = 0,00</div></div>
+          <i class="electron" style="--y:38%"></i><i class="electron" style="--y:54%"></i><i class="electron" style="--y:65%"></i>
+          <div class="scene-caption" id="caption">Zinkplatte · Elektroskop negativ geladen</div>
+        </div>
+        <div class="controls">
+          <div class="select-row" id="hall-selects">
+            <div class="control"><div class="control-top"><label for="metal">Metallplatte</label></div><select id="metal"><option value="4.3">Zink (4,30 eV)</option><option value="2.28">Natrium (2,28 eV)</option><option value="2.14">Cäsium (2,14 eV)</option><option value="4.70">Kupfer (4,70 eV)</option></select></div>
+            <div class="control"><div class="control-top"><label for="charge-state">Anfangsladung</label></div><select id="charge-state"><option value="negative">Negativ geladen</option><option value="positive">Positiv geladen</option><option value="neutral">Ungeladen</option></select></div>
+          </div>
+          <div class="control"><div class="control-top"><label for="wavelength">Wellenlänge des Lichts</label><span class="value"><span id="wave-val">250</span> nm</span></div><input id="wavelength" type="range" min="180" max="700" step="1" value="250"><div class="range-labels"><span>180 nm · UV</span><span>700 nm · Rot</span></div></div>
+          <div class="control"><div class="control-top"><label for="intensity">Lichtintensität</label><span class="value"><span id="intensity-val">70</span>%</span></div><input id="intensity" type="range" min="0" max="100" value="70"><div class="range-labels"><span>aus</span><span>stark</span></div></div>
+          <div class="control hidden" id="voltage-control"><div class="control-top"><label for="voltage">Gegenspannung</label><span class="value"><span id="voltage-val">0,0</span> V</span></div><input id="voltage" type="range" min="-2" max="6" step="0.1" value="0"><div class="range-labels"><span>−2 V · Beschleunigung</span><span>+6 V · Bremse</span></div></div>
+          <button class="reset" id="reset">↻ Versuch zurücksetzen</button>
+        </div>
+      </article>
+      <aside class="side">
+        <section class="card"><div class="card-head"><div><h3>Messwerte</h3><div class="sub">Berechnet für das gewählte Metall</div></div><div class="badge">Live</div></div>
+          <div class="readouts"><div class="metric"><div class="label">Photonenenergie</div><strong id="photon-energy">4,96 eV</strong><small> E = hc / λ</small></div><div class="metric"><div class="label">Austrittsarbeit</div><strong id="work-function">4,30 eV</strong><small id="threshold">Grenzwellenlänge: 288 nm</small></div><div class="metric"><div class="label">Max. kinetische Energie</div><strong id="kinetic">0,66 eV</strong><small> Eₖ,max = Eₚₕ − Wₐ</small></div><div class="metric" id="current-metric"><div class="label">Fotostrom (Modell)</div><strong id="current">0,00 nA</strong><small id="stopping">Bremsspannung: 0,66 V</small></div></div>
+          <div class="status" id="status" role="status">Elektronen werden ausgelöst.</div>
+        </section>
+        <section class="card theory"><h3 id="theory-title">Was beobachtest du?</h3><p id="theory-text">Trifft genügend energiereiches Licht auf die negativ geladene Zinkplatte, treten Elektronen aus. Das Elektroskop entlädt sich und seine Blättchen fallen zusammen.</p><div class="equation">E<sub>kin,max</sub> = h · f − W<sub>A</sub></div><p class="hint" id="hint">Erhöhe die Wellenlänge: Ab der Grenzwellenlänge reicht die Energie eines Photons nicht mehr zum Herauslösen.</p></section>
+      </aside>
+    </section>
+    <p class="foot">Vereinfachtes Modell: Die Austrittsarbeiten sind Richtwerte. Der angezeigte Fotostrom ist qualitativ und hängt hier linear von der Lichtintensität ab. Konstanten: hc ≈ 1239,84 eV·nm.</p>
+  </main>
+<script>
+(()=>{
+  const $=id=>document.getElementById(id);
+  const state={mode:'hall',charge:100,last:performance.now()};
+  const wave=$('wavelength'), intensity=$('intensity'), metal=$('metal'), voltage=$('voltage');
+  const fmt=(n,d=2)=>n.toFixed(d).replace('.',',');
+  function update(){
+    const lambda=Number(wave.value), light=Number(intensity.value), work=Number(metal.value), photon=1239.84/lambda, kinetic=Math.max(0,photon-work), threshold=1239.84/work;
+    $('wave-val').textContent=lambda; $('intensity-val').textContent=light;
+    $('photon-energy').textContent=fmt(photon)+' eV'; $('work-function').textContent=fmt(work)+' eV'; $('threshold').textContent='Grenzwellenlänge: '+Math.round(threshold)+' nm';
+    $('kinetic').textContent=fmt(kinetic)+' eV';
+    const active=kinetic>0 && light>0;
+    $('lamp').classList.toggle('off',!active); $('beam').style.opacity=active?'.85':'0';
+    const electrons=document.querySelectorAll('.electron'); electrons.forEach(e=>e.style.animationPlayState=active?'running':'paused');
+    if(state.mode==='hall'){
+      const chargeState=$('charge-state').value;
+      $('charge-mark').textContent=chargeState==='negative'?(state.charge>3?'− − −':state.charge>0?'−':''):(chargeState==='positive'?'+ + +':'');
+      $('scope').style.setProperty('--leaf-angle',chargeState==='neutral'?'0deg':(Math.min(34,Math.abs(state.charge)*.34)*(chargeState==='positive'?1:state.charge>3?1:-1))+'deg');
+      $('caption').textContent=metal.options[metal.selectedIndex].text.split(' (')[0]+'platte · '+(chargeState==='negative'?(state.charge>3?'negativ geladen':'entladen'):(chargeState==='positive'?'positiv geladen':'ungeladen'));
+      $('status').className='status'+(!active?' off':(chargeState==='negative'&&active?'':' warn'));
+      if(!active) $('status').textContent=light===0?'Lichtquelle aus. Stelle die Intensität höher.':'Keine Elektronen: Die Photonenenergie liegt unter der Austrittsarbeit.';
+      else if(chargeState==='negative') $('status').textContent=state.charge>3?'Elektronen treten aus – das negativ geladene Elektroskop entlädt sich.':'Das Elektroskop ist entladen.';
+      else if(chargeState==='positive') $('status').textContent='Elektronen treten aus, aber das Elektroskop bleibt positiv geladen (es wird noch positiver).';
+      else $('status').textContent='Elektronen werden aus der Platte gelöst; die ungeladene Platte wird dadurch positiv.';
+    } else {
+      const v=Number(voltage.value), current=active?light*.12*Math.max(0,1-Math.max(0,v)/Math.max(kinetic,.01)):0;
+      $('voltage-val').textContent=fmt(v,1); $('current').textContent=fmt(current)+' nA'; $('meter').textContent='I = '+fmt(current)+' nA'; $('stopping').textContent='Bremsspannung: '+fmt(kinetic)+' V';
+      $('caption').textContent=active?'Elektronen bewegen sich zur Anode':'Kein messbarer Fotostrom';
+      $('status').className='status'+(!active?' off':(current===0?' warn':''));
+      $('status').textContent=!active?(light===0?'Lichtquelle aus. Stelle die Intensität höher.':'Kein Fotoeffekt: Photonenergie kleiner als Austrittsarbeit.'):(current===0?'Die Gegenspannung stoppt selbst die schnellsten Elektronen.':'Fotoelektronen erreichen die Anode; ein Fotostrom fließt.');
+    }
+  }
+  function setMode(mode){state.mode=mode;const photo=mode==='photo';
+    $('tab-hall').setAttribute('aria-selected',String(!photo));$('tab-photo').setAttribute('aria-selected',String(photo));$('scene').classList.toggle('photo',photo);
+    $('scene-title').textContent=photo?'Fotozelle':'Hallwachs-Versuch'; $('scene-sub').textContent=photo?'Einfluss von Lichtfrequenz und Gegenspannung auf den Fotostrom':'Entladung eines geladenen Elektroskops durch UV-Licht'; $('mode-badge').textContent=photo?'Fotozelle':'Elektroskop'; $('scene-label').textContent=photo?'Versuchsaufbau · Fotozelle':'Versuchsaufbau · Seitenansicht';
+    $('hall-selects').classList.toggle('hidden',photo);$('voltage-control').classList.toggle('hidden',!photo);$('current-metric').classList.toggle('hidden',!photo);
+    $('theory-title').textContent=photo?'Einstein-Gleichung':'Was beobachtest du?';
+    $('theory-text').textContent=photo?'Die maximale Energie der Fotoelektronen hängt von der Frequenz ab. Eine höhere Intensität erhöht (oberhalb der Grenzfrequenz) die Zahl der Elektronen und damit den Strom.':'Trifft genügend energiereiches Licht auf die negativ geladene Zinkplatte, treten Elektronen aus. Das Elektroskop entlädt sich und seine Blättchen fallen zusammen.';
+    $('hint').textContent=photo?'Die Gegenspannung bremst die Elektronen. Bei der Bremsspannung kommt selbst das schnellste Elektron nicht mehr an – der Fotostrom wird null.':'Erhöhe die Wellenlänge: Ab der Grenzwellenlänge reicht die Energie eines Photons nicht mehr zum Herauslösen.'; update();
+  }
+  $('tab-hall').addEventListener('click',()=>setMode('hall'));$('tab-photo').addEventListener('click',()=>setMode('photo'));
+  [wave,intensity,metal,$('charge-state'),voltage].forEach(el=>el.addEventListener('input',update));
+  $('reset').addEventListener('click',()=>{wave.value=250;intensity.value=70;metal.value='4.3';$('charge-state').value='negative';voltage.value=0;state.charge=100;update()});
+  function animate(now){const dt=Math.min(.1,(now-state.last)/1000);state.last=now;
+    if(state.mode==='hall'&&$('charge-state').value==='negative'&&Number(intensity.value)>0&&1239.84/Number(wave.value)>Number(metal.value)){state.charge=Math.max(0,state.charge-dt*Number(intensity.value)*.85);update()}
+    requestAnimationFrame(animate)
+  }
+  update();requestAnimationFrame(animate);
+})();
+</script>
+</body>
+</html>
